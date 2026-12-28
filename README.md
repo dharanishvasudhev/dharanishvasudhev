@@ -12,24 +12,7 @@
 
 ## About Me
 
-Passionate about turning real-world ideas into clean Python, data, and software projects. Browse 25 curated project(s) with source code and documentation below.
-
-## Featured Projects
-
-| Project | Category | Description | Date |
-| ------- | -------- | ----------- | ---- |
-| [OpenCV](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/11-opencv) | Python / Tools | View source code and documentation. | 2026-12-28 |
-| [Password Strength Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/10-password-strength-checker) | Python / Tools | Evaluates password complexity and gives actionable improvement tips. | 2026-12-27 |
-| [Sales Moving Average Forecast](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/09-sales-moving-average-forecast) | Data Science | Computes 3-day moving averages to smooth and forecast sales data. | 2026-12-26 |
-| [Expense Tracker CLI](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/08-expense-tracker-cli) | ML / AI | Tracks daily expenses and summarizes spending by category. | 2026-12-25 |
-| [Weather Anomaly Detector](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/07-weather-anomaly-detector) | ML / AI | Flags unusual daily temperature spikes using z-score detection. | 2026-12-24 |
-| [Customer Churn Risk Scorer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/06-customer-churn-risk-scorer) | ML / AI | Logistic-style scoring script estimating customer churn probability. | 2026-12-23 |
-| [Movie Sentiment Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/05-movie-sentiment-checker) | NLP | Lexicon-based sentiment scoring tool for short movie reviews. | 2026-12-22 |
-| [Student Grade Analyzer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/04-student-grade-analyzer) | Data Science | Calculates class averages, medians, top performers, and grade bands. | 2026-12-21 |
-| [Iris Flower Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/03-iris-flower-classifier) | ML / AI | K-nearest neighbors classifier on a compact Iris sample dataset. | 2026-12-20 |
-| [Email Spam Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/02-email-spam-classifier) | NLP | Keyword and Naive Bayes inspired spam vs ham message classifier. | 2026-12-19 |
-
-[View all 11 curated projects →](https://github.com/dharanishvasudhev/10-days-ml-python-demo)
+Passionate about turning real-world ideas into clean Python, data, and software projects. Browse 14 curated project(s) with source code and documentation below.
 
 ## Other GitHub Repositories
 
@@ -54,7 +37,7 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 
 <div align="center">
 
-![Total Projects](https://img.shields.io/badge/Projects-25-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-11-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-14-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
+![Total Projects](https://img.shields.io/badge/Projects-14-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-0-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-14-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
 
 </div>
 
@@ -62,14 +45,13 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 
 | Language / Domain | Projects | Share |
 | ----------------- | -------- | ----- |
-| Jupyter Notebook | 6 | 27% |
-| ML / AI | 5 | 23% |
-| NLP | 2 | 9% |
-| Data Science | 2 | 9% |
-| Python / Tools | 2 | 9% |
-| Python | 2 | 9% |
-| HTML | 2 | 9% |
-| C | 1 | 5% |
+| Jupyter Notebook | 6 | 43% |
+| Python | 2 | 14% |
+| HTML | 2 | 14% |
+| C | 1 | 7% |
+| JavaScript | 1 | 7% |
+| TypeScript | 1 | 7% |
+| C++ | 1 | 7% |
 
 ---
 
