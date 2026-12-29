@@ -12,7 +12,22 @@
 
 ## About Me
 
-Passionate about turning real-world ideas into clean Python, data, and software projects. Browse 14 curated project(s) with source code and documentation below.
+Passionate about turning real-world ideas into clean Python, data, and software projects. Browse 24 curated project(s) with source code and documentation below.
+
+## Featured Projects
+
+| Project | Category | Description | Date |
+| ------- | -------- | ----------- | ---- |
+| [Password Strength Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/10-password-strength-checker) | Python / Tools | View source code and documentation. | 2026-12-27 |
+| [Sales Moving Average Forecast](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/09-sales-moving-average-forecast) | Data Science | View source code and documentation. | 2026-12-26 |
+| [Expense Tracker CLI](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/08-expense-tracker-cli) | Python / Tools | View source code and documentation. | 2026-12-25 |
+| [Weather Anomaly Detector](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/07-weather-anomaly-detector) | Data Science | View source code and documentation. | 2026-12-24 |
+| [Customer Churn Risk Scorer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/06-customer-churn-risk-scorer) | ML / AI | View source code and documentation. | 2026-12-23 |
+| [Movie Sentiment Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/05-movie-sentiment-checker) | NLP | View source code and documentation. | 2026-12-22 |
+| [Student Grade Analyzer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/04-student-grade-analyzer) | Data Science | View source code and documentation. | 2026-12-21 |
+| [Iris Flower Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/03-iris-flower-classifier) | ML / AI | View source code and documentation. | 2026-12-20 |
+| [Email Spam Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/02-email-spam-classifier) | NLP | View source code and documentation. | 2026-12-19 |
+| [House Price Predictor](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/01-house-price-predictor) | ML / AI | View source code and documentation. | 2026-12-18 |
 
 ## Other GitHub Repositories
 
@@ -37,7 +52,7 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 
 <div align="center">
 
-![Total Projects](https://img.shields.io/badge/Projects-14-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-0-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-14-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
+![Total Projects](https://img.shields.io/badge/Projects-24-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-10-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-14-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
 
 </div>
 
@@ -45,13 +60,14 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 
 | Language / Domain | Projects | Share |
 | ----------------- | -------- | ----- |
-| Jupyter Notebook | 6 | 43% |
-| Python | 2 | 14% |
-| HTML | 2 | 14% |
-| C | 1 | 7% |
-| JavaScript | 1 | 7% |
-| TypeScript | 1 | 7% |
-| C++ | 1 | 7% |
+| Jupyter Notebook | 6 | 29% |
+| ML / AI | 3 | 14% |
+| Data Science | 3 | 14% |
+| NLP | 2 | 10% |
+| Python / Tools | 2 | 10% |
+| Python | 2 | 10% |
+| HTML | 2 | 10% |
+| C | 1 | 5% |
 
 ---
 
