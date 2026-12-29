@@ -2,9 +2,11 @@
 
 # Hi, I'm Dharanish Vasudhev
 
-### Software & Machine Learning Developer
+### AI/ML & Python Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-2563eb?style=for-the-badge)](https://dharanishvasudhev.github.io)
+*Demo Institute of Technology • Tamil Nadu, India*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-2563eb?style=for-the-badge)](https://dharanishvasudhev.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharanishvasudhev)
 
 </div>
 
@@ -12,30 +14,18 @@
 
 ## About Me
 
-Passionate about turning real-world ideas into clean Python, data, and software projects. Browse 35 curated project(s) with source code and documentation below.
+Passionate about turning real-world ideas into clean Python, ML, and software projects.
 
-## Featured Projects
+## Tech Stack & Skills
 
-| Project | Category | Description | Date |
-| ------- | -------- | ----------- | ---- |
-| [Password Strength Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/10-password-strength-checker) | Python / Tools | View source code and documentation. | 2026-12-27 |
-| [Sales Moving Average Forecast](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/09-sales-moving-average-forecast) | Data Science | View source code and documentation. | 2026-12-26 |
-| [Expense Tracker CLI](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/08-expense-tracker-cli) | Python / Tools | View source code and documentation. | 2026-12-25 |
-| [Weather Anomaly Detector](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/07-weather-anomaly-detector) | Data Science | View source code and documentation. | 2026-12-24 |
-| [Customer Churn Risk Scorer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/06-customer-churn-risk-scorer) | ML / AI | View source code and documentation. | 2026-12-23 |
-| [Movie Sentiment Checker](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/05-movie-sentiment-checker) | NLP | View source code and documentation. | 2026-12-22 |
-| [Student Grade Analyzer](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/04-student-grade-analyzer) | Data Science | View source code and documentation. | 2026-12-21 |
-| [Iris Flower Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/03-iris-flower-classifier) | ML / AI | View source code and documentation. | 2026-12-20 |
-| [Email Spam Classifier](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/02-email-spam-classifier) | NLP | View source code and documentation. | 2026-12-19 |
-| [House Price Predictor](https://github.com/dharanishvasudhev/10-days-ml-python-demo/tree/main/01-house-price-predictor) | ML / AI | View source code and documentation. | 2026-12-18 |
-
-[View all 20 curated projects →](https://github.com/dharanishvasudhev/10-days-ml-python-demo)
+![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1e293b?style=flat-square) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-1e293b?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-1e293b?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1e293b?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=flat-square) ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=flat-square)
 
 ## Other GitHub Repositories
 
 | Repository | Language | Description | Updated |
 | ---------- | -------- | ----------- | ------- |
 | [gitbridge-demo](https://github.com/dharanishvasudhev/gitbridge-demo) | — | Explore source code on GitHub. | 2026-12-29 |
+| [10-days-ml-python-demo](https://github.com/dharanishvasudhev/10-days-ml-python-demo) | Python | demo for gitbridge | 2026-12-28 |
 | [AIML](https://github.com/dharanishvasudhev/AIML) | Jupyter Notebook | Explore source code on GitHub. | 2026-08-11 |
 | [embedUR](https://github.com/dharanishvasudhev/embedUR) | Jupyter Notebook | Explore source code on GitHub. | 2026-08-11 |
 | [GitDemo](https://github.com/dharanishvasudhev/GitDemo) | C | Explore source code on GitHub. | 2026-06-25 |
@@ -49,13 +39,14 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 | [OpenCV](https://github.com/dharanishvasudhev/OpenCV) | Jupyter Notebook | Explore source code on GitHub. | 2025-03-08 |
 | [IoT](https://github.com/dharanishvasudhev/IoT) | C++ | Explore source code on GitHub. | 2025-03-08 |
 | [Deep_Learning](https://github.com/dharanishvasudhev/Deep_Learning) | Jupyter Notebook | Explore source code on GitHub. | 2025-03-08 |
-| [Machine_Learning](https://github.com/dharanishvasudhev/Machine_Learning) | Jupyter Notebook | Explore source code on GitHub. | 2025-03-08 |
+
+[Browse all repositories on GitHub →](https://github.com/dharanishvasudhev?tab=repositories)
 
 ## Profile Stats
 
 <div align="center">
 
-![Total Projects](https://img.shields.io/badge/Projects-35-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-20-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-15-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
+![Total Projects](https://img.shields.io/badge/Projects-16-2563eb?style=for-the-badge) ![Curated Projects](https://img.shields.io/badge/Curated-0-10b981?style=for-the-badge) ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-16-6366f1?style=for-the-badge) ![Total Stars](https://img.shields.io/badge/Stars-1-f59e0b?style=for-the-badge)
 
 </div>
 
@@ -63,19 +54,18 @@ Passionate about turning real-world ideas into clean Python, data, and software 
 
 | Language / Domain | Projects | Share |
 | ----------------- | -------- | ----- |
-| Data Science | 6 | 20% |
-| Jupyter Notebook | 6 | 20% |
-| Python / Tools | 5 | 17% |
-| ML / AI | 5 | 17% |
-| NLP | 3 | 10% |
-| Python | 2 | 7% |
-| HTML | 2 | 7% |
-| Web Dev | 1 | 3% |
+| Jupyter Notebook | 6 | 40% |
+| Python | 3 | 20% |
+| HTML | 2 | 13% |
+| C | 1 | 7% |
+| JavaScript | 1 | 7% |
+| TypeScript | 1 | 7% |
+| C++ | 1 | 7% |
 
 ---
 
 <div align="center">
 
-[GitHub](https://github.com/dharanishvasudhev) • [Portfolio](https://dharanishvasudhev.github.io)
+[GitHub](https://github.com/dharanishvasudhev) • [LinkedIn](https://www.linkedin.com/in/dharanishvasudhev) • [Portfolio](https://dharanishvasudhev.github.io)
 
 </div>
